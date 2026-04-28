@@ -1,0 +1,6 @@
+@Aurel_Adestira_Salsabila_modu9_103082400041_HostAddress = http://localhost:5058
+
+GET {{Aurel_Adestira_Salsabila_modu9_103082400041_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
